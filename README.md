@@ -37,6 +37,8 @@ The original `replaydata` string from the API is:
 We reverse all of that to get the raw PSON bytes, then gzip them.
 Result: **40–60% smaller** than the original string, with full round-trip fidelity.
 
+To measure this on stored replays (read-only): `node scripts/measure_compression.js`.
+
 ---
 
 ## How the scraper reads bonk.io
